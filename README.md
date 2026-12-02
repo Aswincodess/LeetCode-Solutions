@@ -236,4 +236,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/Aswincodess/LeetCode-Solutions/tree/main/0586-customer-placing-the-largest-number-of-orders/) | Easy |
 | [0595-big-countries](https://github.com/Aswincodess/LeetCode-Solutions/tree/main/0595-big-countries/) | Easy |
 | [0607-sales-person](https://github.com/Aswincodess/LeetCode-Solutions/tree/main/0607-sales-person/) | Easy |
+| [1251-average-selling-price](https://github.com/Aswincodess/LeetCode-Solutions/tree/main/1251-average-selling-price/) | Easy |
 <!---LeetCode Topics End-->
